@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Asignación</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Editar Asignación</h1>
+        <div id="mensaje-respuesta" class="mensaje info">Cargando datos de la asignación...</div>
+        
+        <form id="asignacion-form" style="display: none;">
+            <input type="hidden" id="asignacion-id">
+
+            <div class="form-group">
+                <label for="vehiculo">Vehículo:</label>
+                <select id="vehiculo" name="vehiculo" required>
+                    <option value="" disabled selected>Cargando vehículos...</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="conductor">Conductor:</label>
+                <select id="conductor" name="conductor" required>
+                    <option value="" disabled selected>Cargando conductores...</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="km_salida">Kilometraje de Salida:</label>
+                <input type="number" id="km_salida" name="km_salida" required>
+            </div>
+
+            <div class="form-group">
+                <label for="km_llegada">Kilometraje de Llegada:</label>
+                <input type="number" id="km_llegada" name="km_llegada">
+            </div>
+
+            <button type="submit">Guardar Cambios</button>
+        </form>
+    </div>
+    <script src="js/editar_asignacion.js"></script>
+</body>
+</html>

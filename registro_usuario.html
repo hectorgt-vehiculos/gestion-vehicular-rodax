@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Usuario</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Registrar Nuevo Usuario</h1>
+        <form id="form-usuario">
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="role">Rol:</label>
+                <select id="role" name="role" required>
+                    <option value="ADMIN">ADMIN</option>
+                    <option value="TALLER">TALLER</option>
+                    <option value="CLIENTE">CLIENTE</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="password">Contraseña:</label>
+                <input type="password" id="password" name="password" required>
+            </div>
+            <button type="submit">Registrar Usuario</button>
+            <button onclick="location.href='editar_usuario.html'">editar usuario</button>
+            <button onclick="location.href='detalle_usuariotml'">detalles de usuarios</button>
+        </form>
+        <div id="mensaje-respuesta"></div>
+    </div>
+    
+    <script src="usuarios.js"></script>
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Vehículo</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Editar Vehículo</h1>
+        <div id="mensaje-respuesta">Cargando datos del vehículo...</div>
+        <form id="vehiculo-form" style="display: none;">
+            <div class="form-group">
+                <label for="placa">Placa:</label>
+                <input type="text" id="placa" name="placa" required>
+            </div>
+            <div class="form-group">
+                <label for="marca">Marca:</label>
+                <input type="text" id="marca" name="marca" required>
+            </div>
+            <div class="form-group">
+                <label for="modelo">Modelo:</label>
+                <input type="text" id="modelo" name="modelo" required>
+            </div>
+            <div class="form-group">
+                <label for="anio">Año:</label>
+                <input type="number" id="anio" name="anio" required>
+            </div>
+            <div class="form-group">
+                <label for="odometro_actual">Odómetro Actual:</label>
+                <input type="number" id="odometro_actual" name="odometro_actual" required>
+            </div>
+            <div class="form-group checkbox-group">
+                <label for="disponible">Disponible:</label>
+                <input type="checkbox" id="disponible" name="disponible">
+            </div>
+            <button type="submit">Guardar Cambios</button>
+        </form>
+    </div>
+    
+    <script src="editar_vehiculo.js"></script>
+</body>
+</html>

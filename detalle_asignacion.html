@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Asignación</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Detalle de Asignación</h1>
+        <div id="mensaje-respuesta" class="mensaje info">Cargando detalles de la asignación...</div>
+        <div id="asignacion-detalle" style="display: none;">
+            <p><strong>ID de Asignación:</strong> <span id="id-detalle"></span></p>
+            <p><strong>Vehículo (Placa):</strong> <span id="vehiculo-detalle"></span></p>
+            <p><strong>Conductor (Nombre):</strong> <span id="conductor-detalle"></span></p>
+            <p><strong>Kilometraje de Salida:</strong> <span id="km-salida-detalle"></span></p>
+            <p><strong>Kilometraje de Llegada:</strong> <span id="km-llegada-detalle"></span></p>
+            <p><strong>Estado:</strong> <span id="estado-detalle"></span></p>
+            <p><strong>Fecha de Creación:</strong> <span id="fecha-creacion-detalle"></span></p>
+            <div class="acciones-botones">
+                <a id="boton-editar-asignacion" class="boton editar" href="#">Editar</a>
+                 <button id="boton-eliminar-asignacion" class="boton eliminar">Eliminar</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/detalle_asignacion.js"></script>
+</body>
+</html>

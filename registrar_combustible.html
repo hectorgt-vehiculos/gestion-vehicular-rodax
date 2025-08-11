@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrar Combustible</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Registrar Carga de Combustible</h1>
+        <div id="mensaje-respuesta" class="mensaje info">Cargando datos...</div>
+        <form id="combustible-form" style="display: none;">
+            <div class="form-group">
+                <label for="vehiculo">Vehículo:</label>
+                <select id="vehiculo" name="vehiculo" required>
+                    <option value="" disabled selected>Selecciona un vehículo</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="conductor">Conductor:</label>
+                <select id="conductor" name="conductor" required>
+                    <option value="" disabled selected>Selecciona un conductor</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="litros">Litros:</label>
+                <input type="number" id="litros" name="litros" step="0.01" required>
+            </div>
+            <div class="form-group">
+                <label for="costo">Costo:</label>
+                <input type="number" id="costo" name="costo" step="0.01" required>
+            </div>
+            <div class="form-group">
+                <label for="odometro">Odómetro:</label>
+                <input type="number" id="odometro" name="odometro" required>
+            </div>
+            <button type="submit">Registrar Carga</button>
+            <button onclick="location.href='listado_combustibles.html'">vehiculos registrados</button>
+            <button onclick="location.href='editar_combustible.html'">editar vehiculo</button>
+            <button onclick="location.href='detalle_combustible.html'">detalles de vehiculo</button>
+        </form>
+    </div>
+    <script src="js/registrar_combustible.js"></script>
+</body>
+</html>

@@ -51,3 +51,291 @@ header button {
   border-radius: 5px;
   cursor: pointer;
 }
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: #555;
+    font-weight: bold;
+}
+
+.form-group input[type="text"],
+.form-group input[type="number"] {
+    width: 100%;
+    padding: 0.75rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+.form-group input[type="checkbox"] {
+    margin-left: 0.5rem;
+}
+
+button {
+    width: 100%;
+    padding: 1rem;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+#mensaje-respuesta {
+    margin-top: 1.5rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.exito {
+    color: green;
+}
+
+.error {
+    color: red;
+}
+#vehiculos-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 1rem;
+}
+
+#vehiculos-table thead {
+    background-color: #007bff;
+    color: white;
+}
+
+#vehiculos-table th, #vehiculos-table td {
+    padding: 1rem;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+#vehiculos-table tbody tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#vehiculos-table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Estilo para el botón de eliminar */
+.boton-eliminar {
+    display: block;
+    width: 100%;
+    padding: 1rem;
+    margin-top: 1rem;
+    background-color: #dc3545; /* Color rojo para indicar peligro */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.boton-eliminar:hover {
+    background-color: #c82333;
+}
+/* --- Estilos para la página de detalles del usuario --- */
+.acciones-botones {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+    gap: 10px;
+}
+
+.boton-enlace {
+    display: inline-block;
+    padding: 12px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    text-align: center;
+    color: #fff;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    flex-grow: 1;
+}
+
+.boton-enlace.volver {
+    margin-top: 20px;
+    width: 100%;
+    background-color: #6c757d;
+}
+
+.boton-enlace.volver:hover {
+    background-color: #5a6268;
+}
+
+#boton-editar-usuario {
+    background-color: #007bff;
+}
+
+#boton-editar-usuario:hover {
+    background-color: #0056b3;
+}
+
+#usuario-detalle p {
+    background-color: #f8f9fa;
+    padding: 12px;
+    border-left: 4px solid #007bff;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+#usuario-detalle p strong {
+    color: #333;
+}
+
+#mensaje-respuesta {
+    text-align: center;
+    padding: 10px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    font-weight: bold;
+    display: none;
+}
+
+#mensaje-respuesta.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+#mensaje-respuesta.exito {
+    background-color: #d4edda;
+    color: #155724;
+}
+/* --- Estilos para el botón de eliminar --- */
+.boton-eliminar {
+    background-color: #dc3545;
+    color: #fff;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    flex-grow: 1; /* Para que ocupe el espacio disponible */
+}
+
+.boton-eliminar:hover {
+    background-color: #c82333;
+}
+
+/* --- Estilos para la tabla --- */
+#asignaciones-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 0 2px 3px rgba(0,0,0,0.1);
+}
+
+#asignaciones-table th,
+#asignaciones-table td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+#asignaciones-table th {
+    background-color: #f2f2f2;
+    font-weight: bold;
+    color: #333;
+}
+
+#asignaciones-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+#asignaciones-table tr:hover {
+    background-color: #f1f1f1;
+    cursor: pointer;
+}
+
+/* --- Estilos para los mensajes de respuesta (asegúrate de que existan en tu styles.css) --- */
+.mensaje {
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.mensaje.info {
+    background-color: #e2f0fb;
+    color: #007bff;
+}
+
+.mensaje.error {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+/* --- Estilos para los botones de acción --- */
+.acciones-botones {
+    margin-top: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.boton {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+}
+
+.boton.editar {
+    background-color: #ffc107; /* Amarillo para editar */
+}
+
+.boton.eliminar {
+    background-color: #dc3545; /* Rojo para eliminar */
+}
+
+/* --- Estilos para el contenedor de detalles --- */
+#asignacion-detalle p {
+    background-color: #f8f9fa;
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}

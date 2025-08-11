@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Usuario</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Editar Usuario</h1>
+        <div id="mensaje-respuesta">Cargando datos del usuario...</div>
+        <form id="form-editar-usuario" style="display: none;">
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+            <div class="form-group">
+                <label for="nombre">Nombre:</label>
+                <input type="text" id="nombre" name="nombre" required>
+            </div>
+            <div class="form-group">
+                <label for="role">Rol:</label>
+                <select id="role" name="role" required>
+                    <option value="ADMIN">ADMIN</option>
+                    <option value="TALLER">TALLER</option>
+                    <option value="CONDUCTOR">CONDUCTOR</option>
+                    <option value="CLIENTE">CLIENTE</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="password">Nueva Contraseña (opcional):</label>
+                <input type="password" id="password" name="password" placeholder="Deja en blanco para no cambiar">
+            </div>
+            <button type="submit">Guardar Cambios</button>
+        </form>
+    </div>
+    <script src="js/editar_usuario.js"></script>
+</body>
+</html>

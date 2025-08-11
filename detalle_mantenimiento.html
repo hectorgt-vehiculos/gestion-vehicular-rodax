@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Mantenimiento</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Detalle de Mantenimiento</h1>
+        <div id="mensaje-respuesta" class="mensaje info">Cargando detalles del mantenimiento...</div>
+        <div id="mantenimiento-detalle" style="display: none;">
+            <p><strong>ID de Mantenimiento:</strong> <span id="id-detalle"></span></p>
+            <p><strong>Vehículo:</strong> <span id="vehiculo-detalle"></span></p>
+            <p><strong>Taller:</strong> <span id="taller-detalle"></span></p>
+            <p><strong>Tipo:</strong> <span id="tipo-detalle"></span></p>
+            <p><strong>Descripción:</strong> <span id="descripcion-detalle"></span></p>
+            <p><strong>Fecha Programada:</strong> <span id="fecha-programada-detalle"></span></p>
+            <p><strong>Costo:</strong> <span id="costo-detalle"></span></p>
+            <p><strong>Kilometraje Próximo:</strong> <span id="km-proximo-detalle"></span></p>
+            <p><strong>Estado:</strong> <span id="estado-detalle"></span></p>
+            <div class="acciones-botones">
+                <a id="boton-editar" class="boton editar" href="#">Editar</a>
+                <button id="boton-eliminar" class="boton eliminar">Eliminar</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/detalle_mantenimiento.js"></script>
+</body>
+</html>

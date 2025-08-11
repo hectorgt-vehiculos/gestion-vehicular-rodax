@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles del Usuario</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Detalles del Usuario</h1>
+        <div id="mensaje-respuesta">Cargando detalles del usuario...</div>
+        <div class="acciones-botones">
+            <a href="#" id="boton-editar-usuario" class="boton-enlace">Editar Usuario</a>
+            <button type="button" id="boton-eliminar-usuario" class="boton-eliminar">Eliminar Usuario</button>
+        </div>
+
+        <div id="usuario-detalle" style="display: none;">
+            <p><strong>Email:</strong> <span id="email-detalle"></span></p>
+            <p><strong>Nombre:</strong> <span id="nombre-detalle"></span></p>
+            <p><strong>Rol:</strong> <span id="role-detalle"></span></p>
+            <div class="acciones-botones">
+                <a href="#" id="boton-editar-usuario" class="boton-enlace">Editar Usuario</a>
+            </div>
+        </div>
+        <a href="dashboard.html" class="boton-enlace volver">Volver al Panel</a>
+    </div>
+    <script src="js/detalle_usuario.js"></script>
+</body>
+</html>

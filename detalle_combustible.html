@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalle de Combustible</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Detalle de la Carga de Combustible</h1>
+        <div id="mensaje-respuesta" class="mensaje info">Cargando detalles del combustible...</div>
+        <div id="combustible-detalle" style="display: none;">
+            <p><strong>ID de Registro:</strong> <span id="id-detalle"></span></p>
+            <p><strong>Vehículo:</strong> <span id="vehiculo-detalle"></span></p>
+            <p><strong>Conductor:</strong> <span id="conductor-detalle"></span></p>
+            <p><strong>Litros:</strong> <span id="litros-detalle"></span></p>
+            <p><strong>Costo:</strong> <span id="costo-detalle"></span></p>
+            <p><strong>Odómetro:</strong> <span id="odometro-detalle"></span></p>
+            <p><strong>Fecha de Registro:</strong> <span id="fecha-detalle"></span></p>
+            <div class="acciones-botones">
+                <a id="boton-editar" class="boton editar" href="#">Editar</a>
+                <button id="boton-eliminar" class="boton eliminar">Eliminar</button>
+            </div>
+        </div>
+    </div>
+    <script src="js/detalle_combustible.js"></script>
+</body>
+</html>

@@ -1,5 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
   const token = sessionStorage.getItem("access_token");
+  
 
   if (!token) {
     alert("Sesión no válida.");

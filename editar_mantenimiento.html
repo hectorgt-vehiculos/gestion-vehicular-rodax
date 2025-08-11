@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Mantenimiento</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Editar Mantenimiento</h1>
+        <div id="mensaje-respuesta" class="mensaje info">Cargando datos del mantenimiento...</div>
+        
+        <form id="mantenimiento-form" style="display: none;">
+            <input type="hidden" id="mantenimiento-id">
+
+            <div class="form-group">
+                <label for="vehiculo">Vehículo:</label>
+                <select id="vehiculo" name="vehiculo" required>
+                    <option value="" disabled selected>Cargando vehículos...</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="taller">Taller:</label>
+                <select id="taller" name="taller" required>
+                    <option value="" disabled selected>Cargando talleres...</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="tipo">Tipo de Mantenimiento:</label>
+                <select id="tipo" name="tipo" required>
+                    <option value="PREVENTIVO">Preventivo</option>
+                    <option value="CORRECTIVO">Correctivo</option>
+                    <option value="PREDICTIVO">Predictivo</option>
+                </select>
+            </div>
+            
+            <div class="form-group">
+                <label for="descripcion">Descripción:</label>
+                <textarea id="descripcion" name="descripcion" required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="fecha_programada">Fecha Programada:</label>
+                <input type="date" id="fecha_programada" name="fecha_programada" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="costo">Costo:</label>
+                <input type="number" id="costo" name="costo" step="0.01">
+            </div>
+
+            <div class="form-group">
+                <label for="km_proximo">Kilometraje Próximo:</label>
+                <input type="number" id="km_proximo" name="km_proximo">
+            </div>
+
+            <div class="form-group">
+                <label for="estado">Estado:</label>
+                <select id="estado" name="estado">
+                    <option value="PENDIENTE">Pendiente</option>
+                    <option value="EN PROCESO">En Proceso</option>
+                    <option value="COMPLETADO">Completado</option>
+                    <option value="CANCELADO">Cancelado</option>
+                </select>
+            </div>
+
+            <button type="submit">Guardar Cambios</button>
+        </form>
+    </div>
+    <script src="js/editar_mantenimiento.js"></script>
+</body>
+</html>
