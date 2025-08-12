@@ -36,6 +36,8 @@ document.addEventListener("DOMContentLoaded", () => {
                 form.reset();
             } else {
                 const err = await res.json();
+                console.log("Error al registrar usuario:", err); // 👈 Agregado
+
 
                 if (err.code === "token_not_valid") {
                     mensajeDiv.className = "error";
